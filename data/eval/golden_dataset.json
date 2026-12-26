@@ -1,0 +1,114 @@
+[
+  {
+    "id": "q01",
+    "category": "exact_lookup",
+    "question": "What HTTP status code does ERR_DB_POOL_EXHAUSTED return and what causes it?",
+    "expected_chunk_ids": ["observability_errors.md::1"],
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "category": "exact_lookup",
+    "question": "How should application code handle PostgreSQL error code 40P01?",
+    "expected_chunk_ids": ["postgres_performance.md::2"],
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "category": "exact_lookup",
+    "question": "What is the default value of UVICORN_WORKERS and --limit-concurrency in production?",
+    "expected_chunk_ids": ["fastapi_architecture.md::0"],
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "category": "exact_lookup",
+    "question": "What does JWT_ACCESS_TTL_MIN control and what endpoint should clients call when ERR_TOKEN_EXPIRED happens?",
+    "expected_chunk_ids": ["observability_errors.md::3"],
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "category": "semantic",
+    "question": "How can we build a new database index in production without blocking active reads and writes?",
+    "expected_chunk_ids": ["postgres_performance.md::1"],
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "category": "semantic",
+    "question": "How does a running container finish ongoing HTTP requests cleanly before stopping?",
+    "expected_chunk_ids": ["docker_deployment.md::1"],
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "category": "semantic",
+    "question": "How are API keys and database passwords delivered to containers in staging and production?",
+    "expected_chunk_ids": ["docker_deployment.md::2"],
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "category": "semantic",
+    "question": "How are incoming requests traced across structured JSON logs when clients omit a correlation header?",
+    "expected_chunk_ids": ["fastapi_architecture.md::1"],
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "category": "multi_detail",
+    "question": "What are the mandatory connect, read, write, and pool timeouts for httpx.AsyncClient?",
+    "expected_chunk_ids": ["fastapi_architecture.md::2"],
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "category": "multi_detail",
+    "question": "What is the maximum total PostgreSQL connections from one container with 4 workers, and when is PgBouncer required?",
+    "expected_chunk_ids": ["postgres_performance.md::0"],
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "category": "multi_detail",
+    "question": "Under which three conditions are on-call engineers paged?",
+    "expected_chunk_ids": ["observability_errors.md::4"],
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "category": "multi_detail",
+    "question": "What user UID does the runtime Docker stage use, and which files or tools must be excluded from the final image?",
+    "expected_chunk_ids": ["docker_deployment.md::0"],
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "category": "unanswerable",
+    "question": "What is the GraphQL federation cache TTL configured in Kubernetes?",
+    "expected_chunk_ids": [],
+    "answerable": false
+  },
+  {
+    "id": "q14",
+    "category": "unanswerable",
+    "question": "How many Kafka partitions are allocated for the order-events topic?",
+    "expected_chunk_ids": [],
+    "answerable": false
+  },
+  {
+    "id": "q15",
+    "category": "unanswerable",
+    "question": "What is the Redis cluster maxmemory eviction policy for session storage?",
+    "expected_chunk_ids": [],
+    "answerable": false
+  },
+  {
+    "id": "q16",
+    "category": "unanswerable",
+    "question": "Which gRPC retry backoff multiplier is used between internal microservices?",
+    "expected_chunk_ids": [],
+    "answerable": false
+  }
+]

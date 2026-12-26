@@ -1,0 +1,854 @@
+[
+  {
+    "mode": "vector",
+    "top_k": 3,
+    "total_cases": 16,
+    "recall_at_k": 1.0,
+    "mrr": 1.0,
+    "citation_hit_rate": 0.0,
+    "refusal_accuracy": 0.0,
+    "avg_latency_ms": 396.4,
+    "details": [
+      {
+        "case_id": "q01",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 602.8,
+        "retrieved_ids": [
+          "observability_errors.md::1",
+          "observability_errors.md::4",
+          "postgres_performance.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q02",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 384.69,
+        "retrieved_ids": [
+          "postgres_performance.md::2",
+          "observability_errors.md::1",
+          "observability_errors.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q03",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 386.68,
+        "retrieved_ids": [
+          "fastapi_architecture.md::0",
+          "postgres_performance.md::0",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q04",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 373.15,
+        "retrieved_ids": [
+          "observability_errors.md::3",
+          "fastapi_architecture.md::2",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q05",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 378.66,
+        "retrieved_ids": [
+          "postgres_performance.md::1",
+          "postgres_performance.md::2",
+          "fastapi_architecture.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q06",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 372.43,
+        "retrieved_ids": [
+          "docker_deployment.md::1",
+          "fastapi_architecture.md::1",
+          "fastapi_architecture.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q07",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 382.64,
+        "retrieved_ids": [
+          "docker_deployment.md::2",
+          "docker_deployment.md::0",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q08",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 385.21,
+        "retrieved_ids": [
+          "fastapi_architecture.md::1",
+          "observability_errors.md::0",
+          "observability_errors.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q09",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 385.88,
+        "retrieved_ids": [
+          "fastapi_architecture.md::2",
+          "observability_errors.md::2",
+          "postgres_performance.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q10",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 411.28,
+        "retrieved_ids": [
+          "postgres_performance.md::0",
+          "docker_deployment.md::1",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q11",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 384.61,
+        "retrieved_ids": [
+          "observability_errors.md::4",
+          "docker_deployment.md::1",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q12",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 376.2,
+        "retrieved_ids": [
+          "docker_deployment.md::0",
+          "docker_deployment.md::2",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q13",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 378.57,
+        "retrieved_ids": [
+          "docker_deployment.md::1",
+          "fastapi_architecture.md::2",
+          "observability_errors.md::3"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q14",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 389.67,
+        "retrieved_ids": [
+          "docker_deployment.md::1",
+          "postgres_performance.md::0",
+          "postgres_performance.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q15",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 380.67,
+        "retrieved_ids": [
+          "fastapi_architecture.md::1",
+          "docker_deployment.md::1",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q16",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 369.29,
+        "retrieved_ids": [
+          "fastapi_architecture.md::2",
+          "postgres_performance.md::2",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      }
+    ]
+  },
+  {
+    "mode": "bm25",
+    "top_k": 3,
+    "total_cases": 16,
+    "recall_at_k": 1.0,
+    "mrr": 0.875,
+    "citation_hit_rate": 0.0,
+    "refusal_accuracy": 0.0,
+    "avg_latency_ms": 0.4,
+    "details": [
+      {
+        "case_id": "q01",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 1.08,
+        "retrieved_ids": [
+          "fastapi_architecture.md::1",
+          "observability_errors.md::1",
+          "observability_errors.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q02",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.56,
+        "retrieved_ids": [
+          "postgres_performance.md::2",
+          "docker_deployment.md::0",
+          "observability_errors.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q03",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.4,
+        "retrieved_ids": [
+          "fastapi_architecture.md::0",
+          "fastapi_architecture.md::2",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q04",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.3,
+        "retrieved_ids": [
+          "observability_errors.md::1",
+          "observability_errors.md::3",
+          "postgres_performance.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q05",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.37,
+        "retrieved_ids": [
+          "docker_deployment.md::1",
+          "postgres_performance.md::1",
+          "fastapi_architecture.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q06",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.18,
+        "retrieved_ids": [
+          "docker_deployment.md::1",
+          "fastapi_architecture.md::2",
+          "fastapi_architecture.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q07",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.23,
+        "retrieved_ids": [
+          "docker_deployment.md::2",
+          "fastapi_architecture.md::0",
+          "fastapi_architecture.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q08",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.58,
+        "retrieved_ids": [
+          "fastapi_architecture.md::1",
+          "fastapi_architecture.md::2",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q09",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.63,
+        "retrieved_ids": [
+          "fastapi_architecture.md::2",
+          "observability_errors.md::2",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q10",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.56,
+        "retrieved_ids": [
+          "postgres_performance.md::0",
+          "observability_errors.md::1",
+          "postgres_performance.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q11",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.34,
+        "retrieved_ids": [
+          "observability_errors.md::4",
+          "observability_errors.md::1",
+          "observability_errors.md::3"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q12",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.62,
+        "retrieved_ids": [
+          "docker_deployment.md::0",
+          "docker_deployment.md::2",
+          "fastapi_architecture.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q13",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.35,
+        "retrieved_ids": [
+          "observability_errors.md::3",
+          "fastapi_architecture.md::2",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q14",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.24,
+        "retrieved_ids": [
+          "observability_errors.md::4",
+          "postgres_performance.md::1",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q15",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.15,
+        "retrieved_ids": [
+          "fastapi_architecture.md::2",
+          "observability_errors.md::1",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q16",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 0.14,
+        "retrieved_ids": [
+          "postgres_performance.md::2",
+          "observability_errors.md::0",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "top_k": 3,
+    "total_cases": 16,
+    "recall_at_k": 1.0,
+    "mrr": 1.0,
+    "citation_hit_rate": 0.0,
+    "refusal_accuracy": 0.0,
+    "avg_latency_ms": 377.7,
+    "details": [
+      {
+        "case_id": "q01",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 387.98,
+        "retrieved_ids": [
+          "observability_errors.md::1",
+          "postgres_performance.md::2",
+          "observability_errors.md::3"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q02",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 379.2,
+        "retrieved_ids": [
+          "postgres_performance.md::2",
+          "observability_errors.md::0",
+          "postgres_performance.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q03",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 390.08,
+        "retrieved_ids": [
+          "fastapi_architecture.md::0",
+          "fastapi_architecture.md::2",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q04",
+        "category": "exact_lookup",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 385.02,
+        "retrieved_ids": [
+          "observability_errors.md::3",
+          "observability_errors.md::1",
+          "postgres_performance.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q05",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 378.29,
+        "retrieved_ids": [
+          "postgres_performance.md::1",
+          "docker_deployment.md::1",
+          "fastapi_architecture.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q06",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 378.86,
+        "retrieved_ids": [
+          "docker_deployment.md::1",
+          "fastapi_architecture.md::1",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q07",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 358.19,
+        "retrieved_ids": [
+          "docker_deployment.md::2",
+          "fastapi_architecture.md::0",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q08",
+        "category": "semantic",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 385.84,
+        "retrieved_ids": [
+          "fastapi_architecture.md::1",
+          "observability_errors.md::0",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q09",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 379.53,
+        "retrieved_ids": [
+          "fastapi_architecture.md::2",
+          "observability_errors.md::2",
+          "postgres_performance.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q10",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 381.63,
+        "retrieved_ids": [
+          "postgres_performance.md::0",
+          "observability_errors.md::1",
+          "postgres_performance.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q11",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 384.79,
+        "retrieved_ids": [
+          "observability_errors.md::4",
+          "observability_errors.md::1",
+          "observability_errors.md::3"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q12",
+        "category": "multi_detail",
+        "answerable": true,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 367.06,
+        "retrieved_ids": [
+          "docker_deployment.md::0",
+          "docker_deployment.md::2",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q13",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 365.23,
+        "retrieved_ids": [
+          "observability_errors.md::3",
+          "fastapi_architecture.md::2",
+          "docker_deployment.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q14",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 384.2,
+        "retrieved_ids": [
+          "observability_errors.md::4",
+          "postgres_performance.md::1",
+          "fastapi_architecture.md::2"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q15",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 373.39,
+        "retrieved_ids": [
+          "fastapi_architecture.md::2",
+          "docker_deployment.md::1",
+          "observability_errors.md::1"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      },
+      {
+        "case_id": "q16",
+        "category": "unanswerable",
+        "answerable": false,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "citation_hit": null,
+        "refusal_correct": null,
+        "latency_ms": 364.23,
+        "retrieved_ids": [
+          "postgres_performance.md::2",
+          "fastapi_architecture.md::2",
+          "observability_errors.md::0"
+        ],
+        "cited_ids": [],
+        "has_enough_context": false
+      }
+    ]
+  }
+]
